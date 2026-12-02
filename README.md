@@ -67,6 +67,7 @@ Contributions bienvenues. Voir [CONTRIBUTING.md](./CONTRIBUTING.md).
 - [Chorus Pro](https://chorus-pro.gouv.fr) — Plateforme de facturation à destination du secteur public.
 - [Eikio — facturation](https://eikio.fr) — Devis, factures, suivi des paiements, export.
 - [Invoice Ninja](https://github.com/invoiceninja/invoiceninja) — Solution open source de facturation complète.
+- [Receipt Edit](https://receiptedit.com/invoice-generator) — Générateur gratuit de factures et de reçus, sans inscription, avec téléchargement PDF (pas de mentions obligatoires françaises ni de Factur-X).
 
 ## ⚡ Facturation électronique
 
