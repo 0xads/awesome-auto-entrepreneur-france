@@ -95,6 +95,7 @@ Ressources utiles :
 - [Service Public Entreprendre — cotisations sociales](https://entreprendre.service-public.fr/vosdroits/F36232) — Taux, périodicité et fonctionnement du régime micro-social.
 - [Service Public — déclaration de chiffre d'affaires](https://entreprendre.service-public.fr/vosdroits/R19133) — Procédure officielle de déclaration en ligne.
 - [Acre](https://www.service-public.fr/particuliers/vosdroits/F11677) — Exonération partielle de cotisations au démarrage sous conditions.
+- [TrustComponent VAT Checker](https://www.trustcomponent.com/fr/products/vat-checker) — Vérifier dans VIES le numéro de TVA intracommunautaire communiqué par un client professionnel, à l’unité ou par lot. Un compte gratuit comprend 100 vérifications par mois.
 
 ## 🏛️ Protection sociale, retraite & santé
 
