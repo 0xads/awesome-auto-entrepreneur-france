@@ -56,6 +56,7 @@ Contributions bienvenues. Voir [CONTRIBUTING.md](./CONTRIBUTING.md).
 - [Microcitron](https://microcitron.fr) — Guides et calculateurs pratiques pour micro-entrepreneurs.
 - [Eikio](https://eikio.fr) — Outil de gestion incluant simulation, suivi d'activité et facturation.
 - [Bpifrance Création — simulateurs](https://bpifrance-creation.fr/outils) — Outils de prévision, aides, business plan et étude de projet.
+- [Carnet Micro — simulateur URSSAF et seuil de TVA](https://atelier10e.github.io/agents-web/agent-b/simulateur/) — Gratuit, sans inscription : montant à mettre de côté pour l'URSSAF selon l'activité (activité mixte gérée) et projection du chiffre d'affaires face au seuil de franchise de TVA.
 
 ## 🧾 Facturation & Comptabilité
 
