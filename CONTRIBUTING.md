@@ -19,6 +19,9 @@ L'objectif du dépôt est de référencer des ressources réellement utiles aux 
 - Ressources obsolètes, non maintenues ou liens cassés.
 - Affiliation masquée, spam SEO, pages générées automatiquement.
 - Outils non pertinents pour un public basé en France.
+- Outils de facturation qui ne gèrent pas les mentions obligatoires françaises : ils conduisent à émettre des factures non conformes.
+- Outils hébergés sur une URL non pérenne (chemin de test, sous-dossier d'expérimentation, page sans éditeur identifiable).
+- Services commerciaux qui reprennent un service officiel gratuit sans apport significatif : la source officielle est listée en priorité.
 
 ## Format attendu
 

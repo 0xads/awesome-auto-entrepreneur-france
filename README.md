@@ -91,6 +91,7 @@ Ressources utiles :
 - [impots.gouv.fr — franchise en base de TVA](https://www.impots.gouv.fr/professionnel/la-franchise-en-base-de-tva) — Règles officielles, conditions et options.
 - [Service Public Entreprendre — actualité TVA 2025](https://www.service-public.fr/entreprendre/actualites/A17995?profil=micro-entrepreneur) — Point officiel sur la suspension puis l'évolution du projet de seuil unique.
 - [impots.gouv.fr — versement libératoire](https://www.impots.gouv.fr/professionnel/le-versement-liberal-de-limpot-sur-le-revenu) — Option fiscale du micro-entrepreneur.
+- [VIES — Commission européenne](https://ec.europa.eu/taxation_customs/vies/) — Service officiel gratuit, sans compte, pour vérifier le numéro de TVA intracommunautaire d'un client professionnel de l'UE.
 - [impots.gouv.fr — CFE](https://www.impots.gouv.fr/professionnel/la-cotisation-fonciere-des-entreprises-cfe) — Cotisation foncière des entreprises.
 - [Service Public Entreprendre — cotisations sociales](https://entreprendre.service-public.fr/vosdroits/F36232) — Taux, périodicité et fonctionnement du régime micro-social.
 - [Service Public — déclaration de chiffre d'affaires](https://entreprendre.service-public.fr/vosdroits/R19133) — Procédure officielle de déclaration en ligne.
