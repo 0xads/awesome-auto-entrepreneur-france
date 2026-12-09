@@ -56,6 +56,7 @@ Contributions bienvenues. Voir [CONTRIBUTING.md](./CONTRIBUTING.md).
 - [Microcitron](https://microcitron.fr) — Guides et calculateurs pratiques pour micro-entrepreneurs.
 - [Eikio](https://eikio.fr) — Outil de gestion incluant simulation, suivi d'activité et facturation.
 - [Bpifrance Création — simulateurs](https://bpifrance-creation.fr/outils) — Outils de prévision, aides, business plan et étude de projet.
+- [Simulateur auto-entrepreneur](https://simulateur-auto-entrepreneur.fr/) — Estimation du revenu net : cotisations Urssaf, comparaison barème / versement libératoire, ACRE, TVA et trimestres de retraite ; bilan PDF sans compte.
 
 ## 🧾 Facturation & Comptabilité
 
