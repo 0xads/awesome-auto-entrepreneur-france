@@ -139,6 +139,7 @@ Ressources utiles :
 - [BODACC](https://www.bodacc.fr) — Annonces civiles et commerciales.
 - [BOFiP](https://bofip.impots.gouv.fr) — Doctrine fiscale de référence.
 - [Legifrance](https://www.legifrance.gouv.fr) — Veille réglementaire et textes consolidés.
+- [La Première Place](https://lapremiereplace.com/) — Annuaire de logiciels pour indépendants, auto-entrepreneurs et TPE, classés par métier et par besoin ; fiches éditeurs gratuites.
 
 ## 🤝 Communautés & entraide
 
