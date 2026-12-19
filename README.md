@@ -57,6 +57,7 @@ Contributions bienvenues. Voir [CONTRIBUTING.md](./CONTRIBUTING.md).
 - [Eikio](https://eikio.fr) — Outil de gestion incluant simulation, suivi d'activité et facturation.
 - [Bpifrance Création — simulateurs](https://bpifrance-creation.fr/outils) — Outils de prévision, aides, business plan et étude de projet.
 - [Simulateur auto-entrepreneur](https://simulateur-auto-entrepreneur.fr/) — Estimation du revenu net : cotisations Urssaf, comparaison barème / versement libératoire, ACRE, TVA et trimestres de retraite ; bilan PDF sans compte.
+- [logiciel-gestion-de-stock.fr](https://logiciel-gestion-de-stock.fr/) — Logiciel en ligne de suivi des entrées, sorties et inventaires, avec seuil d'alerte par produit et valeur du stock calculée en continu ; formule gratuite limitée en nombre de produits.
 
 ## 🧾 Facturation & Comptabilité
 
