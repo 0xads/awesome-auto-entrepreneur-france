@@ -62,6 +62,7 @@ Contributions bienvenues. Voir [CONTRIBUTING.md](./CONTRIBUTING.md).
 
 - [economie.gouv.fr — mentions obligatoires sur une facture](https://www.economie.gouv.fr/cedef/fiches-pratiques/mentions-obligatoires-dune-facture-lessentiel) — Référence claire sur les mentions obligatoires.
 - [Service Public Entreprendre — devis et factures](https://entreprendre.service-public.fr/vosdroits/F31808) — Obligations de facturation selon les cas.
+- [Mentions obligatoires d'une facture, selon votre cas (z.ax)](https://z-ax.com/outils/mentions-obligatoires-facture/) : 8 questions (statut, franchise de TVA, client, montant) pour obtenir la liste des mentions qui vous concernent, avec l'article de loi pour chaque ligne et les nouvelles mentions de septembre 2027.
 - [Service Public Entreprendre — obligations du micro-entrepreneur](https://www.economie.gouv.fr/entreprises/gerer-sa-micro-entreprise/micro-entrepreneur-auto-entrepreneur-quelles-sont-vos-obligations) — Comptabilité, pièces à conserver, obligations courantes.
 - [Factur-X / FNFE-MPE](https://www.fnfe-mpe.org/factur-x/) — Standard de facture électronique hybride PDF/XML.
 - [Présentation officielle Factur-X (PDF)](https://www.fnfe-mpe.org/wp-content/uploads/2021/05/FNFE-MPE-Factur-X-presentation-20210518.pdf) — Support de présentation du standard.
